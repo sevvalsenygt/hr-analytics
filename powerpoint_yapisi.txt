@@ -1,0 +1,73 @@
+[Slayt 1 - Kapak]
+HR Analytics Projesi
+- Modern İK Süreçleri için Web Tabanlı Çözüm
+[Logo ve görsel]
+
+[Slayt 2 - Proje Özeti]
+• İnsan Kaynakları süreçlerini dijitalleştiren web uygulaması
+• Aday değerlendirme ve analiz platformu
+• Modern web teknolojileri ile geliştirilmiş dashboard
+[Dashboard'dan ekran görüntüsü]
+
+[Slayt 3 - Kullanılan Temel Teknolojiler]
+• Frontend: React.js, Material-UI, Framer Motion
+• Veri Yönetimi: Axios, React Query
+• Görselleştirme: Recharts, React Player
+• Routing: React Router v6
+• State Yönetimi: React Hooks
+[Teknoloji logolarının grid görünümü]
+
+[Slayt 4 - Dashboard ve UI Yapısı]
+• Modern ve Responsive Tasarım
+  - React.js ve Material-UI framework
+  - Mobil uyumlu grid sistemi
+  - Smooth geçiş animasyonları
+[Dashboard ekran görüntüsü ve responsive görünümler]
+
+[Slayt 5 - Aday Bilgileri Yönetimi]
+• Veri Yönetimi ve Optimizasyon
+  - API entegrasyonu (Axios)
+  - Önbellekleme sistemi (React Query)
+  - Responsive veri tablosu
+[Aday listesi ekran görüntüsü]
+
+[Slayt 6 - Video Mülakat Sistemi]
+• Video İşleme Özellikleri
+  - React Player entegrasyonu
+  - Optimize edilmiş video yükleme
+  - Özelleştirilmiş kontroller
+[Video player ekran görüntüsü]
+
+[Slayt 7 - Duygu Analizi Görselleştirme]
+• İnteraktif Veri Görselleştirme
+  - Recharts grafikleri
+  - Gerçek zamanlı veri güncelleme
+  - Görsel analiz panelleri
+[Duygu analizi grafikleri]
+
+[Slayt 8 - Uygunluk Skoru Sistemi]
+• Aday Değerlendirme Sistemi
+  - Filtrelenebilir skorlama tablosu
+  - Kurumsal tema entegrasyonu
+  - Dinamik detay sayfaları
+[Skor tablosu ekran görüntüsü]
+
+[Slayt 9 - Teknik Özellikler ve Avantajlar]
+• Performans Optimizasyonu
+• Responsive Tasarım
+• Modern UI/UX
+• Kolay Bakım ve Geliştirme
+[İlgili ikonlar ve görseller]
+
+[Slayt 10 - Teşekkürler & İletişim]
+• Proje GitHub Linki
+• İletişim Bilgileri
+• Sorular?
+[İletişim bilgileri ve sosyal medya ikonları]
+
+Not: Her slayta eklenecek öneriler:
+- Alt bilgi: Proje adı ve tarih
+- Slayt numarası
+- Kurumsal renkler ve tema
+- Minimal ve modern tasarım
+- Görsellerle desteklenmiş içerik 

@@ -1,0 +1,76 @@
+<div>
+  <TextField
+    fullWidth
+    label="Company Name"
+    name="name"
+    value={formData.name}
+    onChange={handleChange}
+    error={!!errors.name}
+    helperText={errors.name}
+  />
+  <TextField
+    fullWidth
+    label="Industry"
+    name="industry"
+    value={formData.industry}
+    onChange={handleChange}
+    error={!!errors.industry}
+    helperText={errors.industry}
+  />
+  <TextField
+    fullWidth
+    select
+    label="Company Size"
+    name="size"
+    value={formData.size}
+    onChange={handleChange}
+    error={!!errors.size}
+    helperText={errors.size}
+  >
+    {COMPANY_SIZES.map((size) => (
+      <MenuItem key={size} value={size}>
+        {size} employees
+      </MenuItem>
+    ))}
+  </TextField>
+  <TextField
+    fullWidth
+    label="Location"
+    name="location"
+    value={formData.location}
+    onChange={handleChange}
+    error={!!errors.location}
+    helperText={errors.location}
+  />
+  <TextField
+    fullWidth
+    label="Website"
+    name="website"
+    value={formData.website}
+    onChange={handleChange}
+    error={!!errors.website}
+    helperText={errors.website}
+    placeholder="https://example.com"
+  />
+  <TextField
+    fullWidth
+    label="Logo URL"
+    name="logo_url"
+    value={formData.logo_url}
+    onChange={handleChange}
+    error={!!errors.logo_url}
+    helperText={errors.logo_url}
+    placeholder="https://example.com/logo.png"
+  />
+  <TextField
+    fullWidth
+    label="Description"
+    name="description"
+    value={formData.description}
+    onChange={handleChange}
+    error={!!errors.description}
+    helperText={errors.description}
+    multiline
+    rows={4}
+  />
+</div> 
